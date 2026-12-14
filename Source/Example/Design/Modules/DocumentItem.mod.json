@@ -1,0 +1,122 @@
+{
+  "Name": "DocumentItem",
+  "Fields": [
+    {
+      "JsonFieldSettings": {
+        "JsonNodes": [
+          {
+            "Key": "name"
+          },
+          {
+            "Key": "quantity",
+            "NodeType": "Number"
+          },
+          {
+            "Key": "unit_price",
+            "NodeType": "Number"
+          },
+          {
+            "Key": "unit_name"
+          },
+          {
+            "Key": "tax_type"
+          },
+          {
+            "Key": "price",
+            "NodeType": "Number"
+          }
+        ]
+      },
+      "Name": "Json",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.JsonFieldDesign"
+    },
+    {
+      "DbColumn": "name",
+      "DisplayName": "品名",
+      "IsRequired": true,
+      "Name": "Name",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.TextFieldDesign"
+    },
+    {
+      "Format": "#,0.##",
+      "DbColumn": "quantity",
+      "DisplayName": "数量",
+      "Name": "Quantity",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.NumberFieldDesign"
+    },
+    {
+      "Format": "#,0.##",
+      "DbColumn": "unit_price",
+      "DisplayName": "単価",
+      "Name": "UnitPrice",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.NumberFieldDesign"
+    },
+    {
+      "DbColumn": "unit_name",
+      "DisplayName": "単位",
+      "Name": "UnitName",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.TextFieldDesign"
+    },
+    {
+      "EnumName": "消費税区分",
+      "DbColumn": "tax_type",
+      "DisplayName": "消費税区分",
+      "Name": "TaxType",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.SelectFieldDesign"
+    },
+    {
+      "Format": "#,0",
+      "DbColumn": "price",
+      "DisplayName": "金額",
+      "Name": "Price",
+      "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.NumberFieldDesign"
+    }
+  ],
+  "ListLayouts": {
+    "": {
+      "Elements": [
+        [
+          {
+            "FieldName": "Name",
+            "Width": 240,
+            "CanUserSort": false
+          },
+          {
+            "FieldName": "Quantity",
+            "Width": 90,
+            "CanUserSort": false
+          },
+          {
+            "FieldName": "UnitPrice",
+            "Width": 110,
+            "CanUserSort": false
+          },
+          {
+            "FieldName": "UnitName",
+            "Width": 70,
+            "CanUserSort": false
+          },
+          {
+            "FieldName": "TaxType",
+            "Width": 120,
+            "CanUserSort": false
+          },
+          {
+            "FieldName": "Price",
+            "Width": 110,
+            "CanUserSort": false,
+            "IsViewOnly": true
+          }
+        ]
+      ]
+    }
+  },
+  "SearchLayouts": {
+    "": {
+      "Layout": {
+        "Name": "",
+        "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.SearchGridLayoutDesign"
+      }
+    }
+  }
+}

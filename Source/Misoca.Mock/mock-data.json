@@ -1,0 +1,75 @@
+{
+  "_comment": "Misoca API v3 のモックの架空のデータ。会社名・人名・住所・番号はすべて作り物。トークンとクライアントもモック専用。",
+  "user": { "id": 10001, "email": "user@example.com" },
+  "clients": [
+    { "client_id": "mock-client-id", "client_secret": "mock-client-secret" }
+  ],
+  "access_tokens": [
+    { "token": "mock-access-token", "scope": "write" },
+    { "token": "mock-read-token", "scope": "read" }
+  ],
+  "refresh_tokens": [
+    { "token": "mock-refresh-token", "scope": "write" }
+  ],
+  "company": {
+    "sender_name1": "CLBテスト商事株式会社",
+    "sender_zip_code": "100-0000",
+    "sender_address1": "東京都テスト区サンプル1-2-3",
+    "sender_tel": "03-0000-0000",
+    "sender_email": "billing@example.com",
+    "sender_registration_number": "T0000000000000"
+  },
+  "contact_groups": [
+    { "id": 2001, "recipient_name": "サンプル工業株式会社", "recipient_ruby": "さんぷるこうぎょう", "recipient_title": "御中", "tax_option": "USE_SENDER", "created_at": "2026-04-01T09:00:00.000+09:00", "updated_at": "2026-04-01T09:00:00.000+09:00",
+      "mail_settings": { "subjects": { "invoice": "請求書のご送付" } }, "bank_accounts": [ { "detail": "テスト銀行 本店 普通 0000000" } ] },
+    { "id": 2002, "recipient_name": "架空システム合同会社", "recipient_ruby": "かくうしすてむ", "recipient_title": "御中", "tax_option": "EXCLUDE", "created_at": "2026-04-02T10:30:00.000+09:00", "updated_at": "2026-05-10T15:00:00.000+09:00" },
+    { "id": 2003, "recipient_name": "旧取引テスト株式会社", "recipient_ruby": "きゅうとりひきてすと", "recipient_title": "御中", "trashed": true, "trashed_at": "2026-06-01T12:00:00.000+09:00", "created_at": "2026-04-03T11:00:00.000+09:00", "updated_at": "2026-06-01T12:00:00.000+09:00" }
+  ],
+  "contacts": [
+    { "id": 3001, "contact_group_id": 2001, "recipient_code": "C-001", "recipient_name": "サンプル工業株式会社", "recipient_title": "御中", "recipient_notes": "経理部 テスト太郎", "recipient_mail_address": "taro@example.com",
+      "recipient_zip_code": "530-0000", "recipient_address1": "大阪府サンプル市テスト町4-5-6", "recipient_tel_no": "06-0000-0000", "favorited": true, "favorited_at": "2026-04-05T09:00:00.000+09:00", "created_at": "2026-04-01T09:05:00.000+09:00", "updated_at": "2026-04-05T09:00:00.000+09:00" },
+    { "id": 3002, "contact_group_id": 2001, "recipient_code": "C-002", "recipient_name": "サンプル工業株式会社", "recipient_title": "御中", "recipient_notes": "購買部 テスト花子", "recipient_mail_address": "hanako@example.com",
+      "recipient_zip_code": "530-0001", "recipient_address1": "大阪府サンプル市テスト町7-8-9", "created_at": "2026-04-01T09:10:00.000+09:00", "updated_at": "2026-04-01T09:10:00.000+09:00" },
+    { "id": 3003, "contact_group_id": 2002, "recipient_code": "C-003", "recipient_name": "架空システム合同会社", "recipient_title": "御中", "recipient_notes": null, "recipient_mail_address": "info@example.com",
+      "recipient_zip_code": "460-0000", "recipient_address1": "愛知県モック市デモ1-1", "created_at": "2026-04-02T10:35:00.000+09:00", "updated_at": "2026-04-02T10:35:00.000+09:00" },
+    { "id": 3004, "contact_group_id": 2003, "recipient_code": "C-004", "recipient_name": "旧取引テスト株式会社", "recipient_title": "御中", "trashed": true, "trashed_at": "2026-06-01T12:00:00.000+09:00", "created_at": "2026-04-03T11:05:00.000+09:00", "updated_at": "2026-06-01T12:00:00.000+09:00" }
+  ],
+  "dealing_items": [
+    { "id": 4001, "name": "保守サービス (月額)", "unit_price": 50000, "unit_name": "月", "tax_type": "STANDARD_TAX_10", "created_at": "2026-04-01T08:00:00.000+09:00", "updated_at": "2026-04-01T08:00:00.000+09:00" },
+    { "id": 4002, "name": "作業費", "unit_price": 8000, "unit_name": "時間", "tax_type": "STANDARD_TAX_10", "created_at": "2026-04-01T08:01:00.000+09:00", "updated_at": "2026-04-01T08:01:00.000+09:00" },
+    { "id": 4003, "name": "お弁当 (会議用)", "unit_price": 980.5, "unit_name": "個", "tax_type": "REDUCED_TAX_8", "created_at": "2026-04-01T08:02:00.000+09:00", "updated_at": "2026-04-01T08:02:00.000+09:00" }
+  ],
+  "invoices": [
+    { "id": 5001, "invoice_number": "INV-0001", "issue_date": "2026-04-30", "payment_due_on": "2026-05-31", "subject": "4月分 保守サービス", "contact_id": 3001, "issued": true, "invoice_status": 1, "payment_status": 1,
+      "invoice_payment_history": { "last_paid_on": "2026-05-20" }, "archived_at": "2026-05-21T10:00:00.000+09:00",
+      "items": [ { "name": "保守サービス (月額)", "quantity": 1, "unit_price": 50000, "unit_name": "月", "tax_type": "STANDARD_TAX_10" } ],
+      "created_at": "2026-04-30T17:00:00.000+09:00", "updated_at": "2026-05-21T10:00:00.000+09:00" },
+    { "id": 5002, "invoice_number": "INV-0002", "issue_date": "2026-05-31", "payment_due_on": "2026-06-30", "subject": "5月分 保守サービス・作業費", "contact_id": 3001, "issued": true, "invoice_status": 1, "payment_status": 0,
+      "items": [ { "name": "保守サービス (月額)", "quantity": 1, "unit_price": 50000, "unit_name": "月", "tax_type": "STANDARD_TAX_10" },
+                 { "name": "作業費", "quantity": 3.5, "unit_price": 8000, "unit_name": "時間", "tax_type": "STANDARD_TAX_10" } ],
+      "body": { "notes": "お振込手数料はご負担ください。" },
+      "created_at": "2026-05-31T18:00:00.000+09:00", "updated_at": "2026-05-31T18:00:00.000+09:00" },
+    { "id": 5003, "invoice_number": "INV-0003", "issue_date": "2026-05-31", "payment_due_on": "2026-06-30", "subject": "会議用お弁当", "contact_id": 3003, "issued": false, "invoice_status": 0, "payment_status": 0,
+      "items": [ { "name": "お弁当 (会議用)", "quantity": 20, "unit_price": 980.5, "unit_name": "個", "tax_type": "REDUCED_TAX_8" } ],
+      "created_at": "2026-06-01T09:00:00.000+09:00", "updated_at": "2026-06-01T09:00:00.000+09:00" },
+    { "id": 5004, "invoice_number": "INV-0004", "issue_date": "2026-06-30", "payment_due_on": null, "subject": null, "contact_id": 3002, "issued": false, "invoice_status": 0, "payment_status": 0,
+      "items": [],
+      "created_at": "2026-06-30T12:00:00.000+09:00", "updated_at": "2026-06-30T12:00:00.000+09:00" },
+    { "id": 5005, "invoice_number": "INV-9999", "issue_date": "2026-06-15", "subject": "誤って作った請求書", "contact_id": 3003, "trashed_at": "2026-06-16T09:00:00.000+09:00",
+      "items": [ { "name": "作業費", "quantity": 1, "unit_price": 8000, "unit_name": "時間", "tax_type": "STANDARD_TAX_10" } ],
+      "created_at": "2026-06-15T09:00:00.000+09:00", "updated_at": "2026-06-16T09:00:00.000+09:00" }
+  ],
+  "estimates": [
+    { "id": 6001, "estimate_number": "EST-0001", "issue_date": "2026-04-10", "expire_date": "2026-05-10", "subject": "保守サービスのお見積り", "contact_id": 3001, "estimate_status": 1, "payment_status": 1,
+      "items": [ { "name": "保守サービス (月額)", "quantity": 12, "unit_price": 50000, "unit_name": "月", "tax_type": "STANDARD_TAX_10" } ],
+      "created_at": "2026-04-10T10:00:00.000+09:00", "updated_at": "2026-04-10T10:00:00.000+09:00" },
+    { "id": 6002, "estimate_number": "EST-0002", "issue_date": "2026-06-01", "expire_date": "2026-06-30", "subject": "追加作業のお見積り", "contact_id": 3003,
+      "items": [ { "name": "作業費", "quantity": 10, "unit_price": 8000, "unit_name": "時間", "tax_type": "STANDARD_TAX_10" } ],
+      "created_at": "2026-06-01T11:00:00.000+09:00", "updated_at": "2026-06-01T11:00:00.000+09:00" }
+  ],
+  "delivery_slips": [
+    { "id": 7001, "delivery_slip_number": "DS-0001", "issue_date": "2026-05-15", "delivery_date": "2026-05-15", "subject": "会議用お弁当の納品", "contact_id": 3003,
+      "items": [ { "name": "お弁当 (会議用)", "quantity": 20, "unit_price": 980.5, "unit_name": "個", "tax_type": "REDUCED_TAX_8" } ],
+      "created_at": "2026-05-15T12:00:00.000+09:00", "updated_at": "2026-05-15T12:00:00.000+09:00" }
+  ]
+}

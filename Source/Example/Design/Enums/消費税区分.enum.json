@@ -1,0 +1,35 @@
+{
+  "Name": "消費税区分",
+  "Members": [
+    {
+      "Name": "標準税率10",
+      "Value": "STANDARD_TAX_10",
+      "DisplayText": "10%"
+    },
+    {
+      "Name": "軽減税率8",
+      "Value": "REDUCED_TAX_8",
+      "DisplayText": "軽減8%"
+    },
+    {
+      "Name": "税率8",
+      "Value": "STANDARD_TAX_8",
+      "DisplayText": "8%"
+    },
+    {
+      "Name": "税率5",
+      "Value": "STANDARD_TAX_5",
+      "DisplayText": "5%"
+    },
+    {
+      "Name": "対象外",
+      "Value": "EXEMPTED_TAX",
+      "DisplayText": "対象外"
+    },
+    {
+      "Name": "自社情報の設定",
+      "Value": "USE_SENDER",
+      "DisplayText": "自社情報の設定"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "Name": "請求状態",
+  "ValueType": "Number",
+  "Members": [
+    {
+      "Name": "未請求",
+      "Value": "0"
+    },
+    {
+      "Name": "請求済",
+      "Value": "1"
+    }
+  ]
+}

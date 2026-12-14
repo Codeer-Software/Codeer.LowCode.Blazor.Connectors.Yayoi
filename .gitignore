@@ -424,3 +424,6 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Example のデザイナの接続先 (各自の環境のもの。接続文字列を入れるのでリポジトリに入れない)
+Source/Example/Design/designer.settings.Development.json

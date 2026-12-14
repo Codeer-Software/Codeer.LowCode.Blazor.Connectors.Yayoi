@@ -1,0 +1,14 @@
+{
+  "CurrentUserModuleDesignName": "AppUser",
+  "OmitDefaultValues": true,
+  "Versions": [
+    {
+      "AssemblyName": "Codeer.LowCode.Blazor",
+      "Version": "1.4.1.0"
+    },
+    {
+      "AssemblyName": "Codeer.LowCode.Blazor.Extras",
+      "Version": "0.39.1.0"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "Name": "入金状態",
+  "ValueType": "Number",
+  "Members": [
+    {
+      "Name": "未入金",
+      "Value": "0"
+    },
+    {
+      "Name": "入金済",
+      "Value": "1"
+    }
+  ]
+}

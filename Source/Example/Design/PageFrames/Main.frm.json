@@ -1,0 +1,366 @@
+{
+  "IsApplicationRoot": true,
+  "Name": "Main",
+  "Left": {
+    "IsVisible": true,
+    "Home": {
+      "Type": "Text",
+      "Text": "Home"
+    },
+    "Links": [
+      {
+        "Title": "請求書",
+        "Module": "Invoice",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 3,
+              "SortConditions": [
+                {
+                  "Variable": "IssueDate.Value",
+                  "IsDescending": true
+                },
+                {
+                  "Variable": "Id.Value",
+                  "IsDescending": true
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "CanDelete": true,
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "見積書",
+        "Module": "Estimate",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50,
+              "SortConditions": [
+                {
+                  "Variable": "IssueDate.Value",
+                  "IsDescending": true
+                },
+                {
+                  "Variable": "Id.Value",
+                  "IsDescending": true
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "納品書",
+        "Module": "DeliverySlip",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50,
+              "SortConditions": [
+                {
+                  "Variable": "IssueDate.Value",
+                  "IsDescending": true
+                },
+                {
+                  "Variable": "Id.Value",
+                  "IsDescending": true
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "請求書の明細",
+        "Module": "InvoiceLine",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50,
+              "SortConditions": [
+                {
+                  "Variable": "Invoice.Value"
+                },
+                {
+                  "Variable": "LineNumber.Value"
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "取引先",
+        "Module": "ContactGroup",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50,
+              "SortConditions": [
+                {
+                  "Variable": "Id.Value"
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "送り先",
+        "Module": "Contact",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50,
+              "SortConditions": [
+                {
+                  "Variable": "Id.Value"
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "品目",
+        "Module": "DealingItem",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50,
+              "SortConditions": [
+                {
+                  "Variable": "Id.Value"
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "弥生販売の取込",
+        "Module": "HanbaiImport",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50,
+              "SortConditions": [
+                {
+                  "Variable": "Id.Value",
+                  "IsDescending": true
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "得意先 (弥生販売)",
+        "Module": "HanbaiCustomer",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50,
+              "SortConditions": [
+                {
+                  "Variable": "Code.Value"
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "商品 (弥生販売)",
+        "Module": "HanbaiProduct",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50,
+              "SortConditions": [
+                {
+                  "Variable": "Code.Value"
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "受注・売上の明細 (弥生販売)",
+        "Module": "HanbaiSlipLine",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50,
+              "SortConditions": [
+                {
+                  "Variable": "SlipDate.Value"
+                },
+                {
+                  "Variable": "SlipNumber.Value"
+                },
+                {
+                  "Variable": "LineNo.Value"
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "受注 (弥生販売へ出力)",
+        "Module": "SalesOrder",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50,
+              "SortConditions": [
+                {
+                  "Variable": "SlipNumber.Value"
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "CanDelete": true,
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "仕訳の対応",
+        "Module": "KaikeiMapping",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50,
+              "SortConditions": [
+                {
+                  "Variable": "TaxCategory.Value"
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "CanDelete": true,
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "弥生へ渡すファイル",
+        "Module": "FileExport",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50,
+              "SortConditions": [
+                {
+                  "Variable": "Id.Value",
+                  "IsDescending": true
+                }
+              ]
+            },
+            "PagerPosition": "Bottom",
+            "CanDelete": true,
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      },
+      {
+        "Title": "ユーザー",
+        "Module": "AppUser",
+        "ListPageDesign": {
+          "ListFieldDesign": {
+            "CanNavigateToDetail": true,
+            "SearchCondition": {
+              "LimitCount": 50
+            },
+            "PagerPosition": "Bottom",
+            "CanDelete": true,
+            "Name": "",
+            "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+          }
+        }
+      }
+    ],
+    "Foreground": "#ffffff",
+    "BackgroundStart": "#052767",
+    "BackgroundEnd": "#3a0647"
+  },
+  "Right": {
+    "Foreground": "#ffffff",
+    "BackgroundStart": "#052767",
+    "BackgroundEnd": "#3a0647"
+  },
+  "Header": {
+    "Foreground": "#000000",
+    "Background": "#f8f9fa"
+  },
+  "TopPageModuleDesign": {
+    "Module": "Home",
+    "ListPageDesign": {
+      "ListFieldDesign": {
+        "CanNavigateToDetail": true,
+        "SearchCondition": {
+          "LimitCount": 50
+        },
+        "PagerPosition": "Bottom",
+        "Name": "",
+        "TypeFullName": "Codeer.LowCode.Blazor.Repository.Design.ListFieldDesign"
+      }
+    }
+  },
+  "TopPageModule": "Home"
+}

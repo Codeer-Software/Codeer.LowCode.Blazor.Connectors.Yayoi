@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+		<Version>0.1.0</Version>
+		<Authors>Codeer</Authors>
+		<Company>Codeer</Company>
+		<Description>Yayoi connector for Elaphos. Binds modules to Misoca (contacts, dealing items, invoices, estimates and delivery slips through the Misoca API v3 with OAuth 2.0) as a data source, and gets the PDF of a document. Also reads and checks the files exported by Yayoi Hanbai (customers, products, order lines and sales lines), writes order import files for Yayoi Hanbai, and writes journal import files for Yayoi Kaikei Next.</Description>
+		<PackageProjectUrl>https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Connectors.Yayoi</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/Codeer-Software/Codeer.LowCode.Blazor.Connectors.Yayoi</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageTags>Blazor;LowCode;Codeer;Elaphos;Yayoi;Misoca;Hanbai;Kaikei;Connector</PackageTags>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<PackageReleaseNotes>Initial release.</PackageReleaseNotes>
+		<PackageId>Codeer.LowCode.Blazor.Connectors.Yayoi.Server</PackageId>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- テストだけに internal を見せる (製品アセンブリへの IVT は出さない) -->
+		<AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleTo">
+			<_Parameter1>Codeer.LowCode.Blazor.Connectors.Yayoi.Test</_Parameter1>
+		</AssemblyAttribute>
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Codeer.LowCode.Blazor" Version="1.3.76" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="..\..\README.md" Pack="true" PackagePath="\" />
+		<None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+	</ItemGroup>
+
+</Project>
